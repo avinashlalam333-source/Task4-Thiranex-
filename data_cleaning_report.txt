@@ -1,0 +1,30 @@
+Netflix Titles Data Cleaning Report
+===================================
+Rows before cleaning: 8807
+Rows after cleaning:  8807
+Duplicates removed:   0
+
+Missing values before cleaning:
+- director: 2634
+- country: 831
+- cast: 825
+- date_added: 10
+- rating: 4
+- duration: 3
+
+Missing values after cleaning:
+- director: 2634
+- country: 831
+- cast: 825
+- date_added: 10
+- rating: 4
+- duration: 3
+- duration_value: 3
+- duration_unit: 3
+
+Cleaning steps applied:
+- Trimmed whitespace from text fields.
+- Converted blank cells to missing values.
+- Parsed date_added into a datetime column.
+- Split duration into duration_value and duration_unit.
+- Removed duplicate show_id records.
